@@ -1,0 +1,25 @@
+Template adaptado para português - Clínica VidaNova Saúde
+
+Este pacote foi preenchido com dados totalmente fictícios para uso em catálogo/demonstração.
+
+Dados fictícios usados:
+- Nome: Clínica VidaNova Saúde
+- Endereço: Rua das Araucárias, 250 - Centro, Jaraguá do Sul/SC
+- Telefone: (47) 3372-4580
+- WhatsApp: (47) 99974-2816
+- E-mail: contato@vidanovasaude.com.br
+
+Páginas traduzidas/adaptadas:
+- index.html
+- about.html
+- service.html
+- price.html
+- appointment.html
+- team.html
+- testimonial.html
+- blog.html
+- detail.html
+- contact.html
+- search.html
+
+Observação: o layout, imagens, CSS e JavaScript originais foram mantidos. Os créditos do template foram preservados no rodapé.
